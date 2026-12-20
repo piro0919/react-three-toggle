@@ -246,7 +246,7 @@ importers:
         specifier: ^2.3.3
         version: 2.3.3
       next:
-        specifier: ^16.5.2
+        specifier: ^16.5.3
         version: 16.5.3(@babel/core@7.29.19(supports-color@7.2.0))(@types/node@25.9.13)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       preact:
         specifier: ^11.3.0
