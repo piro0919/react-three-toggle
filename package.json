@@ -101,5 +101,5 @@
   "engines": {
     "node": ">=18.20.8"
   },
-  "packageManager": "pnpm@12.30.0"
+  "packageManager": "pnpm@12.30.1"
 }
